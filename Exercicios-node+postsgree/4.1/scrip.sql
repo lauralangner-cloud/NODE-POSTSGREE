@@ -16,3 +16,7 @@ INSERT INTO alunos (nome, turma, nota, presente) VALUES
     ('Carla Matos',    '3DS', 9.2,  false),
     ('Diego Ferreira', '3DS', 4.5,  true),
     ('Elena Costa',    '3DS', 7.8,  true);
+
+    //Comandos
+    SELECT nome, nota FROM alunos ORDER BY nota DESC LIMIT 1;
+    SELECT nome, nota FROM alunos ORDER BY nota ASC  LIMIT 1;
